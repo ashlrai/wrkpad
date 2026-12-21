@@ -85,11 +85,11 @@ jobs:
       - uses: dtolnay/rust-toolchain@6c977a6ca4077a0ceb28ffbe03f59d46e9ac8772 # master
         with:
           toolchain: 1.95.0
-      - uses: taiki-e/install-action@1ed6d7be6168f6c9046541087ff549b6bc581fdf # main
+      - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # main
         with:
           tool: cargo-audit@0.22.2
       - run: cargo audit
-      - uses: taiki-e/install-action@1ed6d7be6168f6c9046541087ff549b6bc581fdf # main
+      - uses: taiki-e/install-action@062d82859d20a0f57c83c675991076a8024f2d02 # main
         with:
           tool: cargo-deny@0.20.2
       - run: cargo deny check
